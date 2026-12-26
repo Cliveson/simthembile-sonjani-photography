@@ -1,0 +1,5 @@
+# Contains GPS coordinates: never publish
+media-originals/
+.vscode/
+.vercel/
+.env*

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simthembile Sonjani | Drone and rugby photography</title>
+<meta name="description" content="Drone footage of river valleys and photographs from the rugby field, by Simthembile Sonjani.">
+<meta property="og:title" content="Simthembile Sonjani | Drone and rugby photography">
+<meta property="og:image" content="https://simthembile-sonjani.vercel.app/img/share.jpg">
+<meta name="theme-color" content="#14201a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231c3f95'/%3E%3Cpath d='M0 0h32v10L0 20z' fill='%23d6362b'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip" href="#valley">Skip to the photographs</a>
+
+<header class="hero">
+  <picture>
+    <source media="(max-aspect-ratio: 1/1)" srcset="img/hero-tall-720.webp">
+    <img src="img/hero-wide-1600.webp" alt="" width="1600" height="900" fetchpriority="high">
+  </picture>
+  <video id="hero-video" muted loop playsinline aria-hidden="true" tabindex="-1"></video>
+  <nav aria-label="Main">
+    <a href="#valley">Valley</a>
+    <a href="#pitch">Pitch</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="hero-text">
+    <h1>Simthembile Sonjani</h1>
+    <p>Rivers from the air. Rugby on the ground.</p>
+  </div>
+  <button class="hero-toggle" id="hero-toggle" type="button" hidden>Pause video</button>
+</header>
+
+<main>
+  <section id="valley" class="valley" aria-labelledby="valley-title">
+    <div class="intro">
+      <h2 id="valley-title">The valley</h2>
+      <p>A dark pool, one pale boulder, then the river breaks over stone shelves. This view is joined from frames of a single drone pass.</p>
+    </div>
+
+    <div class="pano" id="pano" tabindex="0" role="region" aria-label="Wide view of the valley, scrolls sideways">
+      <img src="img/panorama-4200.webp" srcset="img/panorama-2200.webp 2200w, img/panorama-4200.webp 4200w" sizes="(max-width: 700px) 200vw, 160vw" width="4200" height="1294" draggable="false"
+        alt="Wide view of a green river valley: a still, dark pool on the left, pale-barked trees in the centre and water running over flat rock shelves on the right">
+    </div>
+    <p class="hint">Drag or scroll sideways to look around</p>
+
+    <div class="stills">
+      <a class="shot s-water" href="img/still-water-1920.webp"><img loading="lazy" src="img/still-water-1920.webp" srcset="img/still-water-900.webp 900w, img/still-water-1920.webp 1920w" sizes="(max-width: 700px) 100vw, 64vw" width="1920" height="1080" alt="Ripples crossing a dark pool, with a single pale boulder at the far bank"></a>
+      <a class="shot s-fast" href="img/fast-water-1440.webp"><img loading="lazy" src="img/fast-water-900.webp" srcset="img/fast-water-900.webp 900w, img/fast-water-1440.webp 1440w" sizes="(max-width: 700px) 100vw, 32vw" width="1440" height="1920" alt="White water dropping between slabs of grey and orange rock"></a>
+      <a class="shot s-hill" href="img/river-hill-1440.webp"><img loading="lazy" src="img/river-hill-900.webp" srcset="img/river-hill-900.webp 900w, img/river-hill-1440.webp 1440w" sizes="(max-width: 700px) 100vw, 32vw" width="1440" height="1920" alt="A shallow river below a scrub-covered hillside under heavy cloud"></a>
+      <a class="shot s-shelf" href="img/rock-shelves-1920.webp"><img loading="lazy" src="img/rock-shelves-1920.webp" srcset="img/rock-shelves-900.webp 900w, img/rock-shelves-1920.webp 1920w" sizes="(max-width: 700px) 100vw, 64vw" width="1920" height="1080" alt="Water stepping down flat shelves of rock with aloes in the foreground"></a>
+    </div>
+
+    <div class="films">
+      <figure class="film-wide">
+        <video controls playsinline preload="none" poster="img/tree-pool-1920.webp" width="1920" height="1080" src="video/valley.mp4" aria-label="Drone film of the valley, no sound"></video>
+        <figcaption>Pool to rapids, 21 seconds, silent</figcaption>
+      </figure>
+      <figure class="film-tall">
+        <video controls playsinline preload="none" poster="img/hero-tall-720.webp" width="1080" height="1440" src="video/river.mp4" aria-label="Film of the river, no sound"></video>
+        <figcaption>Upstream, 9 seconds, silent</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="pitch" class="pitch" aria-labelledby="pitch-title">
+    <h2 id="pitch-title">Match day</h2>
+    <a class="shot lead" href="img/tackle-1620.webp"><img loading="lazy" src="img/tackle-1620.webp" srcset="img/tackle-800.webp 800w, img/tackle-1620.webp 1620w" sizes="100vw" width="1620" height="1080" alt="Two defenders in blue bring down a ball carrier while a team-mate in a red scrum cap closes in, in front of a red Bellville wall"></a>
+    <div class="squad">
+      <a class="shot q-five" href="img/number-five-1620.webp"><img loading="lazy" src="img/number-five-1620.webp" srcset="img/number-five-800.webp 800w, img/number-five-1620.webp 1620w" sizes="(max-width: 700px) 100vw, 40vw" width="1620" height="1080" alt="Number five jogs away from the camera in a red scrum cap and white sleeves"></a>
+      <p>The tackle lasts a second. The rest is waiting, calling, walking back and going again.</p>
+      <a class="shot q-signal" href="img/signal-1620.webp"><img loading="lazy" src="img/signal-1620.webp" srcset="img/signal-800.webp 800w, img/signal-1620.webp 1620w" sizes="(max-width: 700px) 100vw, 58vw" width="1620" height="1080" alt="A player in a red scrum cap raises a hand to signal while a team-mate walks past"></a>
+      <a class="shot q-hips" href="img/hands-on-hips-1620.webp"><img loading="lazy" src="img/hands-on-hips-1620.webp" srcset="img/hands-on-hips-800.webp 800w, img/hands-on-hips-1620.webp 1620w" sizes="(max-width: 700px) 100vw, 40vw" width="1620" height="1080" alt="Number five stands with hands on hips, looking downfield"></a>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <img loading="lazy" src="img/camera-864.webp" width="864" height="1920" alt="A camera resting on the grass of a rugby field, facing a blue grandstand with a flat-topped mountain behind">
+    <div>
+      <h2 id="contact-title">Got a match or a landscape in mind?</h2>
+      <ul class="reach">
+        <li><a href="mailto:Sonjani.com@gmail.com">Sonjani.com@gmail.com</a></li>
+        <li><a href="tel:+27734994603">073 499 4603</a></li>
+        <li><a href="https://www.facebook.com/Cofayishiye" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer><p>© 2026 Simthembile Sonjani</p><p>Built by <a href="https://github.com/Cliveson" target="_blank" rel="noopener">Clive Masoding</a></p><a href="#top">Back to top</a></footer>
+
+<dialog id="viewer" aria-label="Photograph">
+  <img alt="">
+  <div class="viewer-bar">
+    <button type="button" data-step="-1">Previous</button>
+    <button type="button" data-step="1">Next</button>
+    <button type="button" data-close>Close</button>
+  </div>
+</dialog>
+<script src="script.js" defer></script>
+</body>
+</html>
