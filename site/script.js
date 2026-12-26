@@ -34,6 +34,40 @@ pano.addEventListener('pointerdown', e => {
 pano.addEventListener('pointermove', e => { if (from) pano.scrollLeft = from.left - (e.clientX - from.x); });
 for (const t of ['pointerup', 'pointercancel']) pano.addEventListener(t, () => { from = null; });
 
+// Pinned panorama: the stage sticks while scrolling down moves the view sideways.
+// It always takes at least 1.3 screens of scrolling, so wide screens do not rush past it.
+// If the visitor drags or swipes it instead, the page scroll follows so the two never disagree.
+const track = document.getElementById('pano-track');
+const stage = track.firstElementChild;
+const still = matchMedia('(prefers-reduced-motion: reduce)');
+const travel = () => pano.scrollWidth - pano.clientWidth;
+const distance = () => Math.max(travel(), innerHeight * 1.3);
+const start = () => track.getBoundingClientRect().top + scrollY;
+let expected = 0;
+const follow = () => {
+  if (!track.classList.contains('pinned') || from) return;
+  const left = Math.min(Math.max((scrollY - start()) / distance(), 0), 1) * travel();
+  if (Math.abs(left - pano.scrollLeft) < 1) return;
+  pano.scrollLeft = left;
+  expected = pano.scrollLeft;
+};
+const measure = () => {
+  track.classList.toggle('pinned', !still.matches);
+  document.getElementById('pano-hint').textContent = still.matches
+    ? 'Drag or scroll sideways to look around' : 'Keep scrolling to cross the valley, or drag it';
+  track.style.height = still.matches ? '' : `${stage.offsetHeight + distance()}px`;
+  follow();
+};
+pano.addEventListener('scroll', () => {
+  if (!track.classList.contains('pinned') || Math.abs(pano.scrollLeft - expected) < 2) return;
+  expected = pano.scrollLeft;
+  scrollTo({ top: start() + pano.scrollLeft / travel() * distance(), behavior: 'instant' });
+}, { passive: true });
+addEventListener('scroll', follow, { passive: true });
+addEventListener('resize', measure);
+still.addEventListener('change', measure);
+measure();
+
 // Photo viewer
 const viewer = document.getElementById('viewer');
 const big = viewer.querySelector('img');
